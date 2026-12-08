@@ -1,0 +1,455 @@
+/* Rota · vize şablonu · css/style.css
+   Bu dosya index.html’e, head içindeki şu satırla bağlı:
+   <link rel="stylesheet" href="css/style.css"> */
+
+
+/* 1. Fontlar: fonts/ klasöründeki Inter dosyaları */
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-regular.woff2") format("woff2");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-semibold.woff2") format("woff2");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-bold.woff2") format("woff2");
+  font-weight: 700;
+}
+
+
+/* 2. Figma’daki renk ve yazı stilleri */
+:root {
+  --ana: #0F766E;
+  --ana-hover: #115E59;
+  --ana-acik: #CCFBF1;
+  --metin: #1F2933;
+  --metin-ikincil: #52606D;
+  --zemin: #FAF7F2;
+  --beyaz: #FFFFFF;
+  --kenarlik: #E4E7EB;
+  --alt-metin: #CBD2D9;
+  --doga-zemin: #DCFCE7;
+  --doga-metin: #166534;
+  --deniz-zemin: #DBEAFE;
+  --deniz-metin: #1E40AF;
+  --kis-zemin: #E0E7FF;
+  --kis-metin: #3730A3;
+
+  --h1: 64px;
+  --h2: 40px;
+  --h3: 20px;
+  --govde: 18px;
+  --kucuk: 14px;
+}
+
+
+/* 3. Temel kurallar */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 96px;    /* yapışkan menü, link ile gidilen başlığı örtmesin */
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  font-size: var(--govde);
+  line-height: 1.5;
+  color: var(--metin);
+  background: var(--zemin);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 16px;
+}
+
+h1 {
+  font-size: var(--h1);
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: var(--h2);
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+h3 {
+  font-size: var(--h3);
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+p {
+  margin: 0 0 16px;
+}
+
+a {
+  color: var(--ana);
+}
+
+
+/* 4. Kapsayıcı: içerik en fazla 1200 px genişlikte ve ortada */
+.kapsayici {
+  width: min(100% - 48px, 1200px);
+  margin: 0 auto;
+}
+
+
+/* 5. Üst bölüm: Flexbox ile yan yana */
+.ust-bar {
+  position: sticky;            /* sayfa kayarken üstte kalır */
+  top: 0;
+  z-index: 10;
+  background: var(--beyaz);
+  border-bottom: 1px solid var(--kenarlik);
+}
+
+.ust-bar-ic {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  height: 72px;
+}
+
+.menu {
+  display: flex;
+  gap: 32px;
+  margin-left: auto;           /* menüyü ve butonu sağa iter */
+}
+
+.menu a {
+  color: var(--metin);
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: var(--ana);
+}
+
+
+/* 6. Butonlar: Figma’daki buton bileşeni; :hover = hover varyantı */
+.buton {
+  display: inline-block;
+  padding: 8px 24px;
+  border: 2px solid var(--ana);
+  border-radius: 8px;
+  background: var(--ana);
+  color: var(--beyaz);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.buton:hover {
+  border-color: var(--ana-hover);
+  background: var(--ana-hover);
+}
+
+.buton-ikincil {
+  background: transparent;
+  color: var(--ana);
+}
+
+.buton-ikincil:hover {
+  background: var(--ana-acik);
+  color: var(--ana-hover);
+}
+
+.buton-kucuk {
+  padding: 4px 16px;
+  font-size: 14px;
+}
+
+.butonlar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+
+/* 7. Hero: Grid ile iki kolon */
+.hero {
+  padding: 96px 0;
+}
+
+.hero-izgara {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.hero-aciklama {
+  margin-bottom: 32px;
+  color: var(--metin-ikincil);
+  font-size: 20px;
+}
+
+.hero-gorsel {
+  width: 100%;
+  border-radius: 16px;
+}
+
+
+/* 8. Bölümler */
+.bolum {
+  padding: 96px 0;
+}
+
+.bolum-beyaz {
+  background: var(--beyaz);
+}
+
+.bolum-giris {
+  margin-bottom: 48px;
+  color: var(--metin-ikincil);
+}
+
+
+/* 9. Popüler rotalar: Grid ile üç eşit kolon */
+.kartlar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.kart {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;            /* görselin köşeleri kartın köşesine uysun */
+  border: 1px solid var(--kenarlik);
+  border-radius: 16px;
+  background: var(--beyaz);
+}
+
+.kart-metin {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px;
+}
+
+.kart-metin .buton {
+  margin-top: auto;            /* buton kartın en altına iner; üç kartta aynı hizada */
+}
+
+.kart-metin h3 {
+  margin-bottom: 8px;
+  color: var(--ana);
+}
+
+.kart-metin p {
+  color: var(--metin-ikincil);
+  font-size: 16px;
+}
+
+/* Konum satırı: ikon ve metin yan yana, küçük yazı */
+.kart-bilgi,
+.kart-metin .kart-bilgi {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--metin-ikincil);
+  font-size: var(--kucuk);
+}
+
+/* Etiketler: Figma’daki etiket bileşeninin üç varyantı */
+.etiket {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: var(--kucuk);
+  font-weight: 600;
+}
+
+.etiket-doga {
+  background: var(--doga-zemin);
+  color: var(--doga-metin);
+}
+
+.etiket-deniz {
+  background: var(--deniz-zemin);
+  color: var(--deniz-metin);
+}
+
+.etiket-kis {
+  background: var(--kis-zemin);
+  color: var(--kis-metin);
+}
+
+
+/* 10. Diğer rotalar: Flexbox ile yan yana */
+.mini-kartlar {
+  display: flex;
+  gap: 24px;
+}
+
+.mini-kart {
+  flex: 1;                     /* dört kart eşit genişlikte */
+}
+
+.mini-kart img {
+  margin-bottom: 16px;
+  border-radius: 16px;
+}
+
+.mini-kart h3 {
+  margin-bottom: 8px;
+}
+
+
+/* 11. Alt bölüm: koyu zemin, Flexbox ile yan yana */
+.alt-bilgi {
+  padding: 64px 0 32px;
+  background: var(--metin);
+  color: var(--alt-metin);
+  font-size: var(--kucuk);
+}
+
+.alt-bilgi-ic {
+  display: flex;
+  justify-content: space-between;
+  gap: 48px;
+}
+
+.alt-bilgi-ic img {
+  margin-bottom: 16px;
+}
+
+.alt-kolonlar {
+  display: flex;
+  gap: 64px;
+}
+
+.alt-kolonlar div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.alt-kolonlar h2 {
+  margin: 0 0 8px;
+  color: var(--beyaz);
+  font-size: var(--kucuk);
+}
+
+.alt-kolonlar a {
+  color: var(--alt-metin);
+  text-decoration: none;
+}
+
+.alt-kolonlar a:hover {
+  color: var(--beyaz);
+}
+
+.telif {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid #3E4C59;
+}
+
+
+/* 12. Tablet: 1023 px ve altı (önce masaüstü, sonra küçük ekranlar) */
+@media (max-width: 1023px) {
+  :root {
+    --h1: 48px;
+    --h2: 32px;
+  }
+
+  .hero,
+  .bolum {
+    padding: 64px 0;
+  }
+
+  .hero-izgara {
+    grid-template-columns: 1fr;  /* metin ve görsel alt alta */
+    gap: 48px;
+  }
+
+  .kartlar {
+    gap: 24px;
+  }
+
+  .mini-kartlar {
+    gap: 16px;
+  }
+}
+
+
+/* 13. Telefon: 767 px ve altı */
+@media (max-width: 767px) {
+  :root {
+    --h1: 36px;
+    --h2: 28px;
+    --govde: 16px;
+  }
+
+  html {
+    scroll-padding-top: 128px;   /* üst bölüm telefonda iki satır */
+  }
+
+  .hero,
+  .bolum {
+    padding: 48px 0;
+  }
+
+  /* Üst bölüm: logo ve buton ilk satırda, menü ikinci satırda */
+  .ust-bar-ic {
+    flex-wrap: wrap;
+    gap: 0 16px;
+    height: auto;
+    padding-top: 8px;
+  }
+
+  .ust-bar-ic > .buton {
+    margin-left: auto;
+  }
+
+  .menu {
+    order: 3;
+    width: 100%;
+    gap: 24px;
+    margin-left: 0;
+    padding: 16px 0;
+  }
+
+  .kartlar {
+    grid-template-columns: 1fr;  /* kartlar alt alta */
+  }
+
+  .mini-kartlar {
+    overflow-x: auto;            /* küçük kartlar parmakla yana kaydırılır */
+    padding-bottom: 8px;
+  }
+
+  .mini-kart {
+    flex: 0 0 70%;
+  }
+
+  .alt-bilgi-ic,
+  .alt-kolonlar {
+    flex-direction: column;
+    gap: 32px;
+  }
+}

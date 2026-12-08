@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rota · Hafta sonu için hazır rotalar</title>
+  <!-- CSS dosyasını bu sayfaya bağlayan satır -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Bu şablonda yalnızca ana sayfa var; başka sayfaya gidecek linkler şimdilik "#" -->
+
+  <!-- ÜST BÖLÜM: logo, menü ve buton yan yana (Flexbox) -->
+  <header class="ust-bar">
+    <div class="kapsayici ust-bar-ic">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" width="134" height="40" alt="Rota ana sayfa">
+      </a>
+      <nav class="menu">
+        <a href="#rotalar">Rotalar</a>
+        <a href="#">Nasıl çalışır?</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+      <a class="buton buton-ikincil" href="#">Giriş</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO: solda metin, sağda görsel (Grid ile iki kolon) -->
+    <section class="hero">
+      <div class="kapsayici hero-izgara">
+        <div>
+          <h1>Türkiye’yi rotalarla keşfet</h1>
+          <p class="hero-aciklama">Hazır gezi rotalarını incele, tarihini seç, gerisini bize bırak.</p>
+          <div class="butonlar">
+            <a class="buton" href="#rotalar">Rotaları gör</a>
+            <a class="buton buton-ikincil" href="#">Nasıl çalışır?</a>
+          </div>
+        </div>
+        <img class="hero-gorsel" src="images/balonlar.svg" width="800" height="500"
+             alt="Sıcak hava balonları ve peri bacaları">
+      </div>
+    </section>
+
+    <!-- POPÜLER ROTALAR: üç kart (Grid ile üç eşit kolon) -->
+    <section class="bolum bolum-beyaz" id="rotalar">
+      <div class="kapsayici">
+        <h2>Popüler rotalar</h2>
+        <p class="bolum-giris">Bu ayın en çok tercih edilen üç rotası.</p>
+        <div class="kartlar">
+
+          <article class="kart">
+            <img src="images/balonlar.svg" width="800" height="500" alt="Sıcak hava balonları ve peri bacaları">
+            <div class="kart-metin">
+              <span class="etiket etiket-doga">Doğa</span>
+              <h3>Kapadokya</h3>
+              <p>Peri bacaları arasında gün doğumu ve balon turu.</p>
+              <p class="kart-bilgi"><img src="images/ikon-konum.svg" width="16" height="16" alt="Konum"> 3 gün · Nevşehir</p>
+              <a class="buton buton-ikincil buton-kucuk" href="#">İncele</a>
+            </div>
+          </article>
+
+          <article class="kart">
+            <img src="images/deniz.svg" width="800" height="500" alt="Adanın önünde denizde bir yelkenli">
+            <div class="kart-metin">
+              <span class="etiket etiket-deniz">Deniz</span>
+              <h3>Bozcaada</h3>
+              <p>Bağ evleri, rüzgârlı koylar ve ada sokakları.</p>
+              <p class="kart-bilgi"><img src="images/ikon-konum.svg" width="16" height="16" alt="Konum"> 2 gün · Çanakkale</p>
+              <a class="buton buton-ikincil buton-kucuk" href="#">İncele</a>
+            </div>
+          </article>
+
+          <article class="kart">
+            <img src="images/dag.svg" width="800" height="500" alt="Karlı zirveler ve çam ağaçları">
+            <div class="kart-metin">
+              <span class="etiket etiket-kis">Kış</span>
+              <h3>Uludağ</h3>
+              <p>Karlı zirveler, kayak pistleri ve çam ormanları.</p>
+              <p class="kart-bilgi"><img src="images/ikon-konum.svg" width="16" height="16" alt="Konum"> 2 gün · Bursa</p>
+              <a class="buton buton-ikincil buton-kucuk" href="#">İncele</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- DİĞER ROTALAR: dört küçük kart yan yana (Flexbox); telefonda yana kaydırılır -->
+    <section class="bolum">
+      <div class="kapsayici">
+        <h2>Diğer rotalar</h2>
+        <div class="mini-kartlar">
+
+          <article class="mini-kart">
+            <img src="images/deniz.svg" width="800" height="500" alt="Koyda bir yelkenli">
+            <h3>Kaş</h3>
+            <p class="kart-bilgi">3 gün · Antalya</p>
+          </article>
+
+          <article class="mini-kart">
+            <img src="images/dag.svg" width="800" height="500" alt="Dağlar ve çam ağaçları">
+            <h3>Ayder Yaylası</h3>
+            <p class="kart-bilgi">2 gün · Rize</p>
+          </article>
+
+          <article class="mini-kart">
+            <img src="images/balonlar.svg" width="800" height="500" alt="Vadinin üstünde sıcak hava balonları">
+            <h3>Ihlara Vadisi</h3>
+            <p class="kart-bilgi">1 gün · Aksaray</p>
+          </article>
+
+          <article class="mini-kart">
+            <img src="images/deniz.svg" width="800" height="500" alt="Kıyıda evler ve bir yelkenli">
+            <h3>Ayvalık</h3>
+            <p class="kart-bilgi">2 gün · Balıkesir</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ALT BÖLÜM: logo, linkler ve telif satırı (Flexbox) -->
+  <footer class="alt-bilgi" id="iletisim">
+    <div class="kapsayici alt-bilgi-ic">
+      <div>
+        <img src="images/logo-beyaz.svg" width="134" height="40" alt="Rota">
+        <p>Hazır gezi rotaları · Demo site</p>
+      </div>
+      <div class="alt-kolonlar">
+        <div>
+          <h2>Rotalar</h2>
+          <a href="#rotalar">Kapadokya</a>
+          <a href="#rotalar">Bozcaada</a>
+        </div>
+        <div>
+          <h2>Şirket</h2>
+          <a href="#">Hakkımızda</a>
+          <a href="#">İletişim</a>
+        </div>
+        <div>
+          <h2>Yardım</h2>
+          <a href="#">SSS</a>
+          <a href="#">Gizlilik</a>
+        </div>
+      </div>
+    </div>
+    <p class="kapsayici telif">© 2026 Rota · Bu ders için hazırlanmış örnek bir sitedir.</p>
+  </footer>
+
+</body>
+</html>

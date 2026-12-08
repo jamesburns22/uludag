@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="gok" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C7D2FE"/>
+      <stop offset="1" stop-color="#EEF2FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#gok)"/>
+
+  <!-- Dağlar ve kar -->
+  <path d="M120 400L330 140L540 400Z" fill="#94A3B8"/>
+  <path d="M330 140L282 200L305 192L330 210L352 190L378 200Z" fill="#FFFFFF"/>
+  <path d="M380 400L570 170L780 400Z" fill="#64748B"/>
+  <path d="M570 170L527 222L550 214L572 232L595 212L617 222Z" fill="#FFFFFF"/>
+
+  <!-- Karlı zemin -->
+  <path d="M0 400C150 380 300 395 400 392C520 389 650 380 800 395L800 500L0 500Z" fill="#F8FAFC"/>
+
+  <!-- Çam ağaçları -->
+  <rect x="106" y="408" width="8" height="16" fill="#713F12"/>
+  <path d="M110 330L82 372L138 372Z" fill="#166534"/>
+  <path d="M110 352L76 410L144 410Z" fill="#15803D"/>
+
+  <rect x="166" y="414" width="6" height="12" fill="#713F12"/>
+  <path d="M169 360L148 392L190 392Z" fill="#166534"/>
+  <path d="M169 377L143 416L195 416Z" fill="#15803D"/>
+
+  <rect x="686" y="412" width="8" height="16" fill="#713F12"/>
+  <path d="M690 336L662 378L718 378Z" fill="#166534"/>
+  <path d="M690 358L656 414L724 414Z" fill="#15803D"/>
+</svg>

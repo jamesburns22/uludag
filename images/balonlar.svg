@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="gok" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FEF3C7"/>
+      <stop offset="1" stop-color="#FDBA74"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#gok)"/>
+  <circle cx="640" cy="110" r="48" fill="#FFFBEB"/>
+
+  <!-- Kırmızı balon -->
+  <path d="M200 130A60 60 0 0 1 260 190C260 226 221 247 215 265L185 265C179 247 140 226 140 190A60 60 0 0 1 200 130Z" fill="#EF4444"/>
+  <path d="M200 130C185 160 185 230 193 265L207 265C215 230 215 160 200 130Z" fill="#F87171"/>
+  <path d="M187 265L192 288M213 265L208 288" stroke="#7C2D12" stroke-width="3"/>
+  <rect x="190" y="286" width="20" height="16" rx="3" fill="#7C2D12"/>
+
+  <!-- Yeşil balon -->
+  <path d="M420 82A38 38 0 0 1 458 120C458 143 434 156 430 167L410 167C406 156 382 143 382 120A38 38 0 0 1 420 82Z" fill="#0F766E"/>
+  <path d="M420 82C411 101 411 145 416 167L424 167C429 145 429 101 420 82Z" fill="#14B8A6"/>
+  <path d="M411 167L414 182M429 167L426 182" stroke="#7C2D12" stroke-width="2.5"/>
+  <rect x="413" y="181" width="14" height="11" rx="2" fill="#7C2D12"/>
+
+  <!-- Turuncu balon -->
+  <path d="M560 202A28 28 0 0 1 588 230C588 247 570 256 567 265L553 265C550 256 532 247 532 230A28 28 0 0 1 560 202Z" fill="#EA580C"/>
+  <path d="M560 202C553 216 553 249 557 265L563 265C567 249 567 216 560 202Z" fill="#FB923C"/>
+  <path d="M554 265L556 276M566 265L564 276" stroke="#7C2D12" stroke-width="2"/>
+  <rect x="555" y="275" width="10" height="9" rx="2" fill="#7C2D12"/>
+
+  <!-- Tepeler ve peri bacaları -->
+  <path d="M0 360C120 330 220 345 320 360C430 377 520 340 640 335C710 332 760 345 800 352L800 500L0 500Z" fill="#F59E0B"/>
+  <path d="M140 380L168 305Q176 292 184 305L212 380Z" fill="#92400E"/>
+  <ellipse cx="176" cy="300" rx="13" ry="6" fill="#78350F"/>
+  <path d="M232 385L251 336Q257 327 263 336L282 385Z" fill="#92400E"/>
+  <ellipse cx="257" cy="332" rx="10" ry="5" fill="#78350F"/>
+  <path d="M600 380L626 310Q634 297 642 310L668 380Z" fill="#92400E"/>
+  <ellipse cx="634" cy="305" rx="13" ry="6" fill="#78350F"/>
+  <path d="M0 410C100 385 210 395 300 410C400 427 500 400 610 395C700 391 760 405 800 412L800 500L0 500Z" fill="#D97706"/>
+</svg>
